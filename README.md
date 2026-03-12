@@ -76,3 +76,13 @@ rsconnect::deployApp(
 ```
 
 4. Add the deployed application URL to the "Deployed application" link above and to your GitHub repository's About section.
+
+## manifest.json
+
+The `manifest.json` file specifies R package dependencies for Posit Cloud deployment. If you add or change packages, regenerate it from the project directory:
+
+```r
+rsconnect::writeManifest()
+```
+
+Then commit and push the updated `manifest.json` to GitHub.
